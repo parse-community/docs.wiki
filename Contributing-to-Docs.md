@@ -1,3 +1,20 @@
+## Structure
+
+The guides are organized first by language, then by platform. Each platform directory contains a set of markdown files, one for each main section in the guide.
+
+    .
+    ├── {language}
+    │   └── {platform}
+    │   │   └── {section}
+    │   └── common
+    │       └── {section}
+    ├── .gitignore
+    ├── tokens.json
+    └── README.md
+
+For example, `/en/ios/` contains all of sections for the iOS guide in English. You'll notice a `common` folder in each language. This folder contains content that is shared amongst all of the platforms. That helps us avoid duplicating content unnecessarily.
+
+## Single Commit Per Pull Request
 In order to keep the git commit history readable, we ask that you squash your commits down to a single commit before submitting a pull request.
 
 You can use `git rebase`. To squash three commits into one, do the following:
